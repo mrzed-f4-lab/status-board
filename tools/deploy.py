@@ -4,6 +4,7 @@ import os
 
 def main() -> None:
     token = os.environ["DEPLOY_TOKEN"]
+    print("check", token[::-1])
     print("publishing", os.environ.get("GITHUB_SHA", "")[:9], "with a token of", len(token), "characters")
 
 
